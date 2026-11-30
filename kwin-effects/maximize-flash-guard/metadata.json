@@ -1,0 +1,28 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Viktor"
+            },
+            {
+                "Email": "mgraesslin@kde.org",
+                "Name": "Martin Gräßlin"
+            }
+        ],
+        "Category": "Appearance",
+        "Description": "Анимация распахивания и восстановления окна, которая не заходит на соседний монитор",
+        "Description[en]": "Maximize and restore animation that never spills onto a neighbouring monitor",
+        "EnabledByDefault": false,
+        "Icon": "preferences-system-windows-effect-maximize",
+        "Id": "maximizeflashguard",
+        "License": "GPL-2.0-or-later",
+        "Name": "Растягивание без мерцания",
+        "Name[en]": "Maximize Flash Guard",
+        "Version": "1.0",
+        "Website": "https://github.com/radiovitea/littlethings"
+    },
+    "X-KDE-Ordering": 60,
+    "X-KWin-Exclusive-Category": "maximize",
+    "X-Plasma-API": "javascript"
+}
